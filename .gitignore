@@ -1,10 +1,5 @@
 ﻿.venv-deepface/
 __pycache__/
 *.pyc
-
-# Frontend
-node_modules
-dist
-dist-ssr
-*.local
-*.log
+.env
+.vscode/
